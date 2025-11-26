@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+
+@import "tailwindcss";
+@plugin 'tailwind-scrollbar';
+
+@theme {
+    --color-primary: #F8B602;
+    --color-body: #9A999A;
+    --color-white: white;
+}
+
+
+
+/* common css  */
+
+@layer base{
+    body {
+        background-color: #F2F2F2;
+       font-family: "Inter", sans-serif;
+       font-weight: 400;
+    }
+
+}
+
+li{
+    svg {
+        @apply fill-amber-50;
+    }
+
+
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>yellow cafe</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="shortcut icon" href="src/images/favicon.png" type="image.png" />
+  </head>
+  <body>
+    <!-- menu start -->
+
+    <div
+      class="w-[235px] bg-white h-screen p-[20px] fixed lef-0 top-0"
+      id="leftSidebar"
+    ></div>
+    <!-- menu end -->
+
+    <!-- header start  -->
+
+    <div class="fixed left-[255px] top-0">
+      <div
+        class="w-[calc(100vw-255px)] flex justify-between items-center h-[90px] pr-[20px]"
+        id="headerSection"
+      ></div>
+      <!-- header end  -->
+      <!-- body section start  -->
+
+      <!-- left-side section start  -->
+      <div class="flex">
+        <div
+          class="w-[calc(100vw-580px)] overflow-y-scroll scrollbar-none h-[calc(100vh-70px)]"
+        >
+          <!-- banner start  -->
+
+          <div class="rounded-xl overflow-hidden" id="banner"></div>
+          <!-- banner end -->
+
+          <!-- Food-category start  -->
+          <div id="FoodCategory"></div>
+
+          <!-- Food-category end -->
+
+          <!-- food-carts start  -->
+
+          <div id="foodCartSection"></div>
+
+          <!-- food-carts end -->
+        </div>
+
+        <!-- left-side section end -->
+
+        <!-- right-side start  -->
+
+        <div class="w-[290px] mx-[20px] bg-white rounded-[15px]">
+          <div class="flex flex-col justify-center h-full">
+            <div class="flex justify-center">
+              <img class="w-5" src="src/images/cry.svg" alt="cry-img" />
+              <img class="w-5" src="src/images/cry.svg" alt="cry-img" />
+            </div>
+            <p class="text-body text-center">No order available in cart</p>
+          </div>
+        </div>
+
+        <!-- right-side end  -->
+      </div>
+      <!-- body section end -->
+    </div>
+
+    <div id="modalSection"></div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
